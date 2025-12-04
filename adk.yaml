@@ -1,0 +1,7 @@
+version: "1.0"
+
+agents:
+  - name: hollywood_production_tracker
+    module: agent
+    description: "Hollywood Production News Tracker - Monitors trade publications for film/TV production announcements and generates audio briefings"
+    default: true

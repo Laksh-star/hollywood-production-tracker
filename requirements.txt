@@ -1,0 +1,18 @@
+# Hollywood Production News Tracker - Dependencies
+
+# Core Google ADK Framework
+google-adk>=1.12.0
+
+# Google Generative AI for Gemini models
+google-generativeai>=0.3.0
+
+# Pydantic for data validation and schemas
+pydantic>=2.0.0
+
+# Python dotenv for environment variable management
+python-dotenv>=1.0.0
+
+# Optional: For future API integrations
+# requests>=2.31.0  # For OMDb, TMDb API calls
+# beautifulsoup4>=4.12.0  # For web scraping if needed
+# pandas>=2.0.0  # For data analysis and trend tracking
